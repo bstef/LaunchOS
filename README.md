@@ -11,7 +11,7 @@
 
   <div align="center">
     <!-- launchos-version:start -->
-    <p>v2.4.1 &nbsp; - &nbsp; Oct 22, 2026</p>
+    <p>v2.5.0 &nbsp; - &nbsp; Nov 2, 2026</p>
     <!-- launchos-version:end -->
   </div>
 
@@ -128,10 +128,17 @@ We rebuilt the small details that truly shape daily efficiency, and added severa
       <sub><code>PRO</code></sub>
     </td>
     <td align="center">
+      <img src="assets/icon-dock-menu.svg" alt="Show Apps in Dock Menu" width="72" /><br />
+      <strong>Show Apps in Dock Menu</strong><br />
+      <sub><code>PRO</code></sub>
+    </td>
+    <td align="center">
       <img src="assets/icon-app-source.svg" alt="Custom App Sources" width="72" /><br />
       <strong>Custom App Sources</strong><br />
       <sub><code>PRO</code></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="assets/icon-reorganize.svg" alt="Reorganize Layout" width="72" /><br />
       <strong>Reorganize Layout</strong><br />
